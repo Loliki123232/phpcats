@@ -1,0 +1,30 @@
+<?php
+$images=[
+    'https://cdn1.youla.io/files/images/780_780/67/25/672593ecb8f7c1de70021481-2.jpg',
+    'https://avatars.mds.yandex.net/i?id=50a01663fd82f078156950e84262c52f7fa29606-5176581-images-thumbs&n=13',
+    'https://avatars.mds.yandex.net/i?id=1b3b7f6b0320414d291e0cb5112a21ee_l-12371535-images-thumbs&n=13',
+    'https://i.pinimg.com/originals/09/28/aa/0928aa680354055b400b84191880c3e3.jpg',
+    'https://c.wallhere.com/photos/a7/a1/1600x1116_px-803064.jpg!d',
+    'https://i.pinimg.com/originals/f2/3d/92/f23d920f18bc1f6721d24223f69abfc3.png',
+    'https://i.pinimg.com/736x/7f/cb/64/7fcb643d2d892e965107598d3c22bafa.jpg',
+    'https://i.pinimg.com/736x/47/49/da/4749da092570abfa5b3d7b9b7bedabb5.jpg',
+    'https://cdn.culture.ru/images/b51bf6f2-2902-527a-a5c5-4c9c13a9be7d',
+    'https://i.pinimg.com/736x/17/5d/0d/175d0d4952071cacf62ccfe02de90ec7.jpg',
+    'https://i.pinimg.com/originals/1f/ff/e0/1fffe0abae1db3293bcfbb176bb3339c.jpg',
+    'https://sun9-1.vkuserphoto.ru/s/v1/if2/D70c4cy5d5Fba1INeWOi8Bh_vSkFCx58pMjdSU_JfHIt1vVm1CboCehrRb8hPsfy5y7j2FtSO9pVb0lYrhZDFsOo.jpg?quality=95&as=32x20,48x30,72x45,108x67,160x100,240x150,360x225,480x300,540x337,640x400,720x450,1024x640&from=bu&cs=807x504'
+];
+$names = [
+    'Kity',
+    'Cookie',
+    'Yasha',
+    'Barsik',
+    'Toti',
+    'Sonya',
+    'Monya',
+    'Persik',
+    'Tolik',
+    'Bolik',
+    'Bobik',
+    'Jora'
+];
+?>
